@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+tmp/
+output/
+job-hunt-data/sweep/ingest*/
+job-hunt-data/sweep/careers3*.json
+job-hunt-data/dashboard/data.js

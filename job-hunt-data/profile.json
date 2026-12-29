@@ -1,0 +1,24 @@
+{
+  "candidate": {
+    "name": "Your Full Name",
+    "email": "you@example.com",
+    "phone": "+91 90000 00000",
+    "linkedin": "in/your-handle",
+    "location": "Hyderabad, Telangana, India",
+    "years_experience": 3,
+    "current_title": "Software Engineer"
+  },
+  "scoring": {
+    "related_skills": [],
+    "_related_skills_help": "Skills you really have that your resume doesn't name; they count toward relevance. Use the names in sweep/lexicon.py, e.g. \"JavaScript\", \"Generative AI\", \"Microservices\"."
+  },
+  "cv": {
+    "resume_path": "~/job-hunt-data/cv_base.md",
+    "_resume_path_help": "The resume the sweep reads your skills from: .md or .docx.",
+    "page_length": 2,
+    "headline": "Software Engineer | Python | Cloud",
+    "filename_prefix": "cv_your_name",
+    "required_employers": ["Current Company", "Previous Company"],
+    "never_name": []
+  }
+}

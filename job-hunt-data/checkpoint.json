@@ -1,0 +1,43 @@
+{
+  "last_run": null,
+  "preferences": {
+    "city": "Hyderabad",
+    "city_full": "Hyderabad, Telangana, India",
+    "location_regex": "hyderabad|secunderabad|telangana|remote|work from home|\bwfh\b|pan india|anywhere in india|^india$",
+    "linkedin_geo_id": "105556991",
+    "naukri_locs": [["hyderabad-secunderabad", "hyderabad%2F%20secunderabad"]],
+    "_city_help": "Another city: change city, city_full, location_regex, linkedin_geo_id (the geoId in a LinkedIn jobs search URL for that city) and naukri_locs (the slug and l= value in a Naukri search URL). Apple's career feed only knows Hyderabad unless you add apple_location.",
+    "min_exp_years": 2,
+    "max_exp_years": 3,
+    "posted_within_hours": 72,
+    "joining": "immediate",
+    "salary_lpa_min": 6,
+    "salary_lpa_max": 8,
+    "salary_policy": "Pay is rarely listed. Do not drop a job for missing pay; show 'not listed' and say it is unverified.",
+    "top_n": 10,
+    "designations": ["Software Engineer", "Python Developer", "Backend Developer"],
+    "skill_keywords": ["Python", "FastAPI", "AWS", "SQL"],
+    "walkin_keywords": ["walkin Python Developer", "walkin Software Engineer"],
+    "dealbreakers_extra": ["lead/principal role", "contract via agency fee on candidate"],
+    "company_filter": "Never exclude any company. Rank: 1 big product MNCs, 2 startups, 3 service-based and mid-size. Company type only orders the results.",
+    "match_by": "Skills, not titles: map resume skills to the JD skill list, report matched and missing skills.",
+    "ats_target": 90,
+    "ats_policy": "Tailor a resume per job and score it with sweep/ats.py against that job's description; target 90+. Never add a skill or experience you don't have; if 90 can't be reached truthfully, report the score and the missing skills and ask."
+  },
+  "application_answers": {
+    "name_first": "",
+    "name_last": "",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "github": "",
+    "portfolio": "",
+    "notice_period_days": 0,
+    "current_ctc_inr": null,
+    "expected_ctc_inr": null,
+    "total_experience": "",
+    "current_company": "",
+    "relocation": "",
+    "citizenship": ""
+  }
+}
